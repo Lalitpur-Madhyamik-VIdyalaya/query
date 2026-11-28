@@ -1,0 +1,10 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/leaderboards/page": "app/leaderboards/page.js",
+  "/story/page": "app/story/page.js",
+  "/achievements/page": "app/achievements/page.js",
+  "/daily/page": "app/daily/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/page": "app/page.js"
+}

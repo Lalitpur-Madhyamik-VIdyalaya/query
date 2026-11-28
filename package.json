@@ -1,0 +1,27 @@
+{
+  "name": "query-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QUERY — Story-driven SQL Investigation Game (The Lost Database)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=@query/frontend",
+    "dev:backend": "npm run dev --workspace=@query/backend",
+    "dev:backend:remote": "npm run dev:remote --workspace=@query/backend",
+    "build": "npm run build --workspace=@query/frontend",
+    "build:frontend": "npm run build --workspace=@query/frontend",
+    "typecheck": "npm run typecheck --workspace=@query/shared-types && npm run typecheck --workspace=@query/challenge-data && npm run typecheck --workspace=@query/story-content && npm run typecheck --workspace=@query/frontend && npm run typecheck --workspace=@query/backend",
+    "db:migrate:local": "npm run db:migrate:local --workspace=@query/backend",
+    "db:migrate:remote": "npm run db:migrate:remote --workspace=@query/backend",
+    "deploy:backend": "npm run deploy --workspace=@query/backend"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.168.0"
+  }
+}

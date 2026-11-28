@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fchapters\u002F[chapterId]","\u002Fchapters\u002F[chapterId]\u002Fdialogue","\u002Fmissions\u002F[missionId]\u002Fbriefing","\u002Fmissions\u002F[missionId]\u002Fplay","\u002Fmissions\u002F[missionId]\u002Fresults"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
